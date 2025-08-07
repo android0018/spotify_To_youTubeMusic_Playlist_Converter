@@ -1,0 +1,7 @@
+{
+  "Authorization": "SAPISIDHASH xyz_your_auth_token",
+  "X-Goog-AuthUser": "0",
+  "X-Origin": "https://music.youtube.com",
+  "Cookie": "PREF=...; SID=...; HSID=...; SSID=...; YSC=...; VISITOR_INFO1_LIVE=...",
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)..."
+}
